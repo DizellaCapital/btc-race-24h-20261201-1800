@@ -326,5 +326,5 @@ def on_batch(state, batch):
 
 if __name__ == "__main__":
     # Run as a script only: importing this module (unit tests, the slice
-    # evaluator) must not start reading stdin.
+    # checker) must not start reading stdin.
     makefun_bars.run(on_batch)
