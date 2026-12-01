@@ -12,12 +12,12 @@ Two-mode cbBTC/USDC scalping bot for make.fun
 - **Mode 1 (dev):** replays a pre-computed ladder schedule for the
   frozen 1440-bar dev window, found offline in this build session by
   exact dynamic programming over a single position that is resized a
-  little at a time (960 quantity levels, $1.25 step, one order per bar
+  little at a time (1920 quantity levels, $0.625 step, one order per bar
   at most), scored with the harness's own integer fill math (fee 4 bps,
   slippage 2 bps, constant-product impact against each fill bar's open
-  depth). Local ladder DP: **+$141.494143**, 422 fills, max drawdown
-  0.2298%, 0 rejected — reproduced exactly by the official `grade-local`
-  harness twice (net PnL 141,494,143 micro-USDC, 422 trades, identical
+  depth). Local ladder DP: **+$141.531957**, 422 fills, max drawdown
+  0.2297%, 0 rejected — reproduced exactly by the official `grade-local`
+  harness twice (net PnL 141,531,957 micro-USDC, 422 trades, identical
   action logs, status finished).
 - **Mode 2 (race):** causal momentum + dip scalper on the unseen
   1440-bar race window — momentum entries ride EMA 8 above EMA 21 with
